@@ -1,0 +1,16 @@
+cd42695dd61791e05be8d5d90cd0ffbe *DESCRIPTION
+bb7e0b6ef1168d1ea7da8c39f37292d2 *NAMESPACE
+264597f1c576a446e2f25dbddcc9ecf6 *R/assign_best_group.R
+1318b7716afcfcae8fec936e919e9939 *R/build_neighbors.R
+847530016588a0b7f6c4e0e6f1e93156 *R/compute_affinity.R
+52e3ec5843d6cc202d89ee74a97a292a *R/compute_profiles.R
+58e3365fe02e6cb13bba7679ac1996b2 *R/remove_isolates.R
+2d4344ce04860c5b656412772688a149 *R/spatialRegroup.R
+5403cc5971a33d4f38dd8eddb10044e1 *R/utils.R
+51d9cbeb36abf5f2a77bedbc742a806b *man/assign_best_group.Rd
+bcb5883bcca19938de0ab885e88f0222 *man/build_neighbors.Rd
+ea852a5908c8941e93f888f5cc6fe6e4 *man/compute_affinity.Rd
+ac3c9c05bc41988f82548f4c1f409a11 *man/compute_cohesion.Rd
+45c87877380945509b24c05e9b2d9976 *man/compute_profiles.Rd
+cee6aabfdc61f64deebe746c526a7346 *man/remove_isolates.Rd
+8b945b69a28b164cdb69a122342a2740 *man/spatialRegroup.Rd
